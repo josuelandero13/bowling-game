@@ -1,82 +1,82 @@
-# Bowling Score Calculator
+# Calculadora de Puntuación de Bolos
 
-A Ruby implementation of a bowling score calculator that follows the standard ten-pin bowling scoring rules. This program calculates the total score of a bowling game based on the frames provided.
+Una implementación en Ruby de una calculadora de puntuación de bolos que sigue las reglas estándar de puntuación de bolos. Este programa calcula la puntuación total de una partida de bolos basándose en los cuadros proporcionados.
 
-## Features
+## Características
 
-- Calculates scores for regular frames, spares, and strikes
-- Handles bonus points for spares and strikes
-- Simple and clean object-oriented design
-- Includes test cases for verification
+- Calcula puntuaciones para cuadros regulares, spares y strikes
+- Gestiona puntos de bonificación por spares y strikes
+- Diseño orientado a objetos simple y limpio
+- Incluye casos de prueba para verificación
 
-## Requirements
+## Requisitos
 
-- Ruby 2.7 or higher
-- Minitest (included in Ruby standard library)
+- Ruby 2.7 o superior
+- Minitest (incluido en la biblioteca estándar de Ruby)
 
-## Installation
+## Instalación
 
-1. Clone this repository:
-   ```bash
-   git clone <repository-url>
-   cd bowling
-   ```
+1. Clona este repositorio:
+```bash
+git clone <repository-url>
+cd bowling
+```
 
-2. Ensure you have Ruby installed on your system:
-   ```bash
-   ruby --version
-   ```
+2. Asegúrate de tener Ruby instalado en tu sistema:
+```bash
+ruby --version
+```
 
-## Usage
+## Uso
 
-The program includes a test file with example games. To run the tests:
+El programa incluye un archivo de prueba con partidas de ejemplo. Para ejecutar las pruebas:
 
 ```bash
 ruby test/bowling_test.rb
 ```
 
-### Example Usage in Code
+### Ejemplo de uso en el código
 
 ```ruby
 require_relative 'lib/bowling'
 
-# Example 1: Regular game with strike and spare
+# Ejemplo 1: Partida regular con strike y spare
 frames1 = [[5, 3], [10], [4, 6]]
 score1 = Bowling.new.calculate_score(frames1)
-puts "Score for #{frames1}: #{score1} points"
+puts "Puntuación de #{frames1}: #{score1} puntos"
 
-# Example 2: Game with a strike
+# Ejemplo 2: Partida con strike
 frames2 = [[10], [7, 2], [8, 1]]
 score2 = Bowling.new.calculate_score(frames2)
-puts "Score for #{frames2}: #{score2} points"
+puts "Puntuación de #{frames2}: #{score2} puntos"
 ```
 
-### Input Format
+### Formato de entrada
 
-The `calculate_score` method accepts an array of frames, where each frame is an array of integers representing the number of pins knocked down in each roll.
+El método `calculate_score` acepta una matriz de Marcos, donde cada marco es una matriz de enteros que representa el número de bolos derribados en cada tirada.
 
-- Regular frame: `[3, 4]` (3 pins in first roll, 4 in second)
-- Spare: `[5, 5]` (5 + 5 = 10 pins total)
-- Strike: `[10]` (10 pins in first roll)
+- Marco regular: `[3, 4]` (3 bolos en la primera tirada, 4 en la segunda)
+- Spare: `[5, 5]` (5 + 5 = 10 bolos en total)
+- Strike: `[10]` (10 bolos en la primera tirada)
 
-## Project Structure
+## Estructura del proyecto
 
-- `lib/bowling.rb`: Main class that calculates the bowling score
-- `lib/bowling_points_bonus.rb`: Handles bonus point calculations for spares and strikes
-- `test/bowling_test.rb`: Test cases and example usage
+- `lib/bowling.rb`: Clase principal que calcula la puntuación de los bolos
+- `lib/bowling_points_bonus.rb`: Gestiona el cálculo de puntos de bonificación para spares y strikes
+- `test/bowling_test.rb`: Casos de prueba y ejemplos de uso
 
-## Running Tests
+## Ejecución de pruebas
 
-The test file includes example games that demonstrate how to use the calculator. Run the tests with:
+El archivo de prueba incluye juegos de ejemplo que muestran cómo usar la calculadora. Ejecute las pruebas con:
 
 ```bash
 ruby test/bowling_test.rb
 ```
 
-## Contributing
+## Contribuciones
 
-Feel free to submit issues and enhancement requests.
+No dude en enviarnos sus problemas y solicitudes de mejora.
 
-## License
+## Licencia
 
-This project is open source and available under the [MIT License](LICENSE).
+Este proyecto es de código abierto y está disponible bajo la [Licencia MIT](LICENCIA).
